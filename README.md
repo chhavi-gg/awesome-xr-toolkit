@@ -2,7 +2,7 @@
 
 A short, checked list of tools for making AR, VR and 3D for the web and headsets. Each entry says **what it's for**, so you can choose without opening forty tabs.
 
-![Model, reduce, compress, check](docs/pipeline.svg)
+![Make, reduce, compress, then check on a phone](docs/how.jpg)
 
 **Contents:** [Start here](#start-here) · [Web](#web) · [Engines](#engines) · [Phone and social AR](#phone-and-social-ar) · [Free 3D assets](#free-3d-assets) · [Making and fixing models](#making-and-fixing-models) · [Preparing a model for XR](#preparing-a-model-for-xr) · [Capturing the real world](#capturing-the-real-world) · [Testing and debugging](#testing-and-debugging) · [Standards](#standards) · [Learning](#learning)
 
