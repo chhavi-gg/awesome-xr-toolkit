@@ -154,3 +154,5 @@ Add one plain sentence on what it's for. No sales language.
 ## Licence
 
 The list is [CC0](https://creativecommons.org/publicdomain/zero/1.0/): copy it freely. Each tool keeps its own licence. Links were checked in December 2026.
+
+Headset photo on the cover: "Oculus Quest II" by Maximilian Prandstaetter, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), from Wikimedia Commons, cropped and placed on white.
